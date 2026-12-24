@@ -8,6 +8,8 @@ Download the latest installer from the Releases page:
 
 - [ormaky-writing-studio v1.1.0](https://github.com/ormaki/ormaky-writing-studio/releases/tag/v1.1.0)
 - Installer asset: `ormaky-writing-studio-1.1.0-setup.exe`
-- SHA-256: `D3242636E0A69D94685C936716637FA966AF4DCE7C8E3FCB8BC0C6F895B17DBA`
+- SHA-256: `BD98F2C4DB12E8BA5E2EDD31EB5EF371496ECA111870543FE5090904E2016728`
 
 The installer is per-user, creates Desktop and Start Menu shortcuts, and keeps writing data in `%LOCALAPPDATA%\WritingStudio` across upgrades and uninstall.
+
+This build includes native foreground F8/F9 handling for typewriter mode and paragraph focus.
